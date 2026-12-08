@@ -25,8 +25,10 @@ milestone reads far better than a uniform one nobody believes.
 | Aidan Bennett | Constrained random variables, coverage, contributions | stimulus.py, coverage.py, CONTRIBUTIONS.md | 30% |
 | Eren Durham | Closure, Findings, Report | closure.md, FINDINGS.md, REPORT.pdf | 40% |
  |Nicholas Wilson |Vplan, core environment, testbench | vplan.md, core_env.py, test_final.py | 40% |
+ ---
 **Shared or paired work:**
 **What slipped, and who picked it up: Testbench (picked up by Nicholas Wilson), Report (picked up by Eren Durham), Contributions (picked up by Aidan Bennett)**
+---
 **The three things this team did that we would each defend in an interview:**
 1. Ensured adequate coverage of corner case values within scope 
 2. Demonstrated unexpected behavior for inputs outside tested scope
@@ -34,9 +36,11 @@ milestone reads far better than a uniform one nobody believes.
 ## Non-code contributions
 Real work that leaves a thin git trace — and is graded all the same. Cite the
 artifact where one exists.
+---
 | Member | Contribution | Where it shows |
 |--------|--------------|----------------|
 | Nicholas Wilson | vplan authorship | vplan.md |
+---
 ## AI assistance
 Consistent with the course policy and your `ctm` record: name where an assistant
 was used on capstone work, and who verified the output. The verifier is a named
